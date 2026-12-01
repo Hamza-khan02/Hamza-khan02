@@ -1,0 +1,66 @@
+[
+  {
+    "repo": "TripMate-AI",
+    "name": "TripMate AI",
+    "description": "AI-powered travel planning: trips planned day by day with friends, shared expenses, bookings, a travel document wallet and an India-first destination catalogue",
+    "tech": "Next.js, Flutter, FastAPI, Supabase"
+  },
+  {
+    "repo": "indoor-academy",
+    "name": "Indoor Academy",
+    "description": "Management app for a cricket academy: students, coaches, batches, attendance, fees, tournaments and online booking of nets and turf",
+    "tech": "Next.js, Prisma, SQLite"
+  },
+  {
+    "repo": "MY_JARVIS",
+    "name": "MY JARVIS",
+    "description": "Windows voice assistant that understands Hindi, Hinglish and English, acts on your PC and speaks its replies",
+    "tech": "Python"
+  },
+  {
+    "repo": "mailpilot-app",
+    "name": "MailPilot",
+    "description": "Windows app that sends scheduled emails from your own Gmail and Outlook accounts through the official Gmail API and Microsoft Graph",
+    "tech": "Python",
+    "site": "https://hamza-khan02.github.io/mailpilot/",
+    "siteLabel": "Website"
+  },
+  {
+    "repo": "quirex",
+    "name": "Quirex",
+    "description": "Real-estate web app where admins list properties and users browse and buy them",
+    "tech": "React, Express, MongoDB"
+  },
+  {
+    "repo": "codemotion",
+    "name": "CODEMOTION",
+    "description": "Image reconstruction studio: your photo rebuilt from thousands of true-colour squares",
+    "tech": "TypeScript",
+    "site": "https://codemotion-six.vercel.app",
+    "siteLabel": "Live demo"
+  },
+  {
+    "repo": "collaborative-code-editor",
+    "name": "Collaborative Code Editor",
+    "description": "Write code together in real time in shared rooms, with room chat",
+    "tech": "React, Express, Socket.IO"
+  },
+  {
+    "repo": "tradingview",
+    "name": "TradingView MCP Server",
+    "description": "Lets Claude Desktop control TradingView Desktop: change symbols, export OHLCV data, read indicators, manage alerts",
+    "tech": "TypeScript, Node.js"
+  },
+  {
+    "repo": "living-ascii-portrait",
+    "name": "Living ASCII Portrait",
+    "description": "A portrait made of coloured characters that assembles itself, then breathes, blinks and follows your cursor",
+    "tech": "JavaScript"
+  },
+  {
+    "repo": "codesoft",
+    "name": "codesoft",
+    "description": "Console programs: number guessing game, calculator and tic-tac-toe",
+    "tech": "C++"
+  }
+]

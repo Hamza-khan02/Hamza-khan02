@@ -39,13 +39,24 @@ const me = {
 
 ### 🚀 Featured Projects
 
+<!-- PROJECTS:START -->
+
 | Project | What it does | Tech |
 |---|---|---|
+| **TripMate AI** 🔒 | AI-powered travel planning: trips planned day by day with friends, shared expenses, bookings, a travel document wallet and an India-first destination catalogue | Next.js, Flutter, FastAPI, Supabase |
 | [**Indoor Academy**](https://github.com/Hamza-khan02/indoor-academy) | Management app for a cricket academy: students, coaches, batches, attendance, fees, tournaments and online booking of nets and turf | Next.js, Prisma, SQLite |
+| **MY JARVIS** 🔒 | Windows voice assistant that understands Hindi, Hinglish and English, acts on your PC and speaks its replies | Python |
+| **MailPilot** 🔒<br>[Website](https://hamza-khan02.github.io/mailpilot/) | Windows app that sends scheduled emails from your own Gmail and Outlook accounts through the official Gmail API and Microsoft Graph | Python |
 | [**Quirex**](https://github.com/Hamza-khan02/quirex) | Real-estate web app where admins list properties and users browse and buy them | React, Express, MongoDB |
+| **CODEMOTION** 🔒<br>[Live demo](https://codemotion-six.vercel.app) | Image reconstruction studio: your photo rebuilt from thousands of true-colour squares | TypeScript |
+| **Collaborative Code Editor** 🔒 | Write code together in real time in shared rooms, with room chat | React, Express, Socket.IO |
 | [**TradingView MCP Server**](https://github.com/Hamza-khan02/tradingview) | Lets Claude Desktop control TradingView Desktop: change symbols, export OHLCV data, read indicators, manage alerts | TypeScript, Node.js |
-| [**MailPilot**](https://hamza-khan02.github.io/mailpilot/) | Email automation app for Windows ([website repo](https://github.com/Hamza-khan02/mailpilot)) | Python, HTML |
+| **Living ASCII Portrait** 🔒 | A portrait made of coloured characters that assembles itself, then breathes, blinks and follows your cursor | JavaScript |
 | [**codesoft**](https://github.com/Hamza-khan02/codesoft) | Console programs: number guessing game, calculator and tic-tac-toe | C++ |
+
+<sub>🔒 Private for now. The link shows up here automatically once the repo is public.</sub>
+
+<!-- PROJECTS:END -->
 
 ### 🏆 Achievements & Activity
 
