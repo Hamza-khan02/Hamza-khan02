@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#4f46e5"/></linearGradient>
+<linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<rect width="64" height="64" rx="15" fill="url(#bg)"/>
+<rect width="64" height="64" rx="15" fill="url(#sheen)"/>
+
+<path d="M10 52c9-7 18-9 27-6" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="2.5 3" stroke-linecap="round" opacity=".7"/>
+<ellipse cx="30" cy="51" rx="8" ry="2.2" fill="#0b1b4d" opacity=".3"/>
+<path fill="#fff" fill-rule="evenodd" d="M30 11c-7.9 0-14.2 6.2-14.2 13.9C15.8 35.3 30 50 30 50s14.2-14.7 14.2-25.1C44.2 17.2 37.9 11 30 11zm0 8.6a5.4 5.4 0 1 0 0 10.8 5.4 5.4 0 1 0 0-10.8z"/>
+<path fill="#fde68a" d="M48 8l1.8 4.9L54.7 14.7l-4.9 1.8L48 21.4l-1.8-4.9-4.9-1.8 4.9-1.8z"/>
+<path fill="#fde68a" opacity=".85" d="M53 24l.9 2.4 2.4.9-2.4.9L53 30.6l-.9-2.4-2.4-.9 2.4-.9z"/>
+</svg>

@@ -4,7 +4,7 @@
 //
 // Run: OWNER=<github user> GITHUB_TOKEN=<token> node scripts/update-projects.mjs
 
-import { readFile, writeFile } from 'node:fs/promises';
+import { access, readFile, writeFile } from 'node:fs/promises';
 
 const owner = process.env.OWNER;
 const token = process.env.GITHUB_TOKEN;
@@ -31,6 +31,13 @@ async function isPublic(repo) {
 }
 
 const cell = (text) => String(text).replace(/\|/g, '\\|').replace(/\r?\n/g, ' ');
+const exists = (path) => access(path).then(() => true, () => false);
+
+// Logo: "logo" in projects.json, or assets/logos/<repo in lower case>.svg if that file exists.
+async function logoFor(p) {
+  const path = p.logo || `assets/logos/${p.repo.toLowerCase()}.svg`;
+  return (await exists(path)) ? `<img src="./${path}" width="44" height="44" alt=""><br>` : '';
+}
 
 const projects = JSON.parse(await readFile('projects.json', 'utf8'));
 const rows = [];
@@ -39,9 +46,9 @@ let anyPrivate = false;
 for (const p of projects) {
   const pub = await isPublic(p.repo);
   if (!pub) anyPrivate = true;
-  let name = pub
+  let name = (await logoFor(p)) + (pub
     ? `[**${cell(p.name)}**](https://github.com/${owner}/${p.repo})`
-    : `**${cell(p.name)}** 🔒`;
+    : `**${cell(p.name)}** 🔒`);
   if (p.site) name += `<br>[${cell(p.siteLabel || 'Live')}](${p.site})`;
   rows.push(`| ${name} | ${cell(p.description)} | ${cell(p.tech)} |`);
   console.log(`${pub ? 'public ' : 'private'}  ${p.repo}`);
@@ -49,7 +56,7 @@ for (const p of projects) {
 
 const table = [
   '| Project | What it does | Tech |',
-  '|---|---|---|',
+  '|:---:|---|---|',
   ...rows,
   ...(anyPrivate
     ? ['', '<sub>🔒 Private for now. The link shows up here automatically once the repo is public.</sub>']

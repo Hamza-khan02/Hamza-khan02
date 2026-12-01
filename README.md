@@ -42,17 +42,17 @@ const me = {
 <!-- PROJECTS:START -->
 
 | Project | What it does | Tech |
-|---|---|---|
-| **TripMate AI** 🔒 | AI-powered travel planning: trips planned day by day with friends, shared expenses, bookings, a travel document wallet and an India-first destination catalogue | Next.js, Flutter, FastAPI, Supabase |
-| [**Indoor Academy**](https://github.com/Hamza-khan02/indoor-academy) | Management app for a cricket academy: students, coaches, batches, attendance, fees, tournaments and online booking of nets and turf | Next.js, Prisma, SQLite |
+|:---:|---|---|
+| <img src="./assets/logos/tripmate-ai.svg" width="44" height="44" alt=""><br>**TripMate AI** 🔒 | AI-powered travel planning: trips planned day by day with friends, shared expenses, bookings, a travel document wallet and an India-first destination catalogue | Next.js, Flutter, FastAPI, Supabase |
+| <img src="./assets/logos/indoor-academy.svg" width="44" height="44" alt=""><br>[**Indoor Academy**](https://github.com/Hamza-khan02/indoor-academy) | Management app for a cricket academy: students, coaches, batches, attendance, fees, tournaments and online booking of nets and turf | Next.js, Prisma, SQLite |
 | **MY JARVIS** 🔒 | Windows voice assistant that understands Hindi, Hinglish and English, acts on your PC and speaks its replies | Python |
-| **MailPilot** 🔒<br>[Website](https://hamza-khan02.github.io/mailpilot/) | Windows app that sends scheduled emails from your own Gmail and Outlook accounts through the official Gmail API and Microsoft Graph | Python |
-| [**Quirex**](https://github.com/Hamza-khan02/quirex) | Real-estate web app where admins list properties and users browse and buy them | React, Express, MongoDB |
-| **CODEMOTION** 🔒<br>[Live demo](https://codemotion-six.vercel.app) | Image reconstruction studio: your photo rebuilt from thousands of true-colour squares | TypeScript |
-| **Collaborative Code Editor** 🔒 | Write code together in real time in shared rooms, with room chat | React, Express, Socket.IO |
-| [**TradingView MCP Server**](https://github.com/Hamza-khan02/tradingview) | Lets Claude Desktop control TradingView Desktop: change symbols, export OHLCV data, read indicators, manage alerts | TypeScript, Node.js |
-| **Living ASCII Portrait** 🔒 | A portrait made of coloured characters that assembles itself, then breathes, blinks and follows your cursor | JavaScript |
-| [**codesoft**](https://github.com/Hamza-khan02/codesoft) | Console programs: number guessing game, calculator and tic-tac-toe | C++ |
+| <img src="./assets/logos/mailpilot-app.svg" width="44" height="44" alt=""><br>**MailPilot** 🔒<br>[Website](https://hamza-khan02.github.io/mailpilot/) | Windows app that sends scheduled emails from your own Gmail and Outlook accounts through the official Gmail API and Microsoft Graph | Python |
+| <img src="./assets/logos/quirex.svg" width="44" height="44" alt=""><br>[**Quirex**](https://github.com/Hamza-khan02/quirex) | Real-estate web app where admins list properties and users browse and buy them | React, Express, MongoDB |
+| <img src="./assets/logos/codemotion.svg" width="44" height="44" alt=""><br>**CODEMOTION** 🔒<br>[Live demo](https://codemotion-six.vercel.app) | Image reconstruction studio: your photo rebuilt from thousands of true-colour squares | TypeScript |
+| <img src="./assets/logos/collaborative-code-editor.svg" width="44" height="44" alt=""><br>**Collaborative Code Editor** 🔒 | Write code together in real time in shared rooms, with room chat | React, Express, Socket.IO |
+| <img src="./assets/logos/tradingview.svg" width="44" height="44" alt=""><br>[**TradingView MCP Server**](https://github.com/Hamza-khan02/tradingview) | Lets Claude Desktop control TradingView Desktop: change symbols, export OHLCV data, read indicators, manage alerts | TypeScript, Node.js |
+| <img src="./assets/logos/living-ascii-portrait.svg" width="44" height="44" alt=""><br>**Living ASCII Portrait** 🔒 | A portrait made of coloured characters that assembles itself, then breathes, blinks and follows your cursor | JavaScript |
+| <img src="./assets/logos/codesoft.svg" width="44" height="44" alt=""><br>[**codesoft**](https://github.com/Hamza-khan02/codesoft) | Console programs: number guessing game, calculator and tic-tac-toe | C++ |
 
 <sub>🔒 Private for now. The link shows up here automatically once the repo is public.</sub>
 
