@@ -51,7 +51,7 @@ const me = {
 | <img src="./assets/logos/codemotion.svg" width="44" height="44" alt=""><br>**CODEMOTION** 🔒<br>[Live demo](https://codemotion-six.vercel.app) | Image reconstruction studio: your photo rebuilt from thousands of true-colour squares | TypeScript |
 | <img src="./assets/logos/collaborative-code-editor.svg" width="44" height="44" alt=""><br>**Collaborative Code Editor** 🔒 | Write code together in real time in shared rooms, with room chat | React, Express, Socket.IO |
 | <img src="./assets/logos/tradingview.svg" width="44" height="44" alt=""><br>[**TradingView MCP Server**](https://github.com/Hamza-khan02/tradingview) | Lets Claude Desktop control TradingView Desktop: change symbols, export OHLCV data, read indicators, manage alerts | TypeScript, Node.js |
-| <img src="./assets/logos/living-ascii-portrait.svg" width="44" height="44" alt=""><br>**Living ASCII Portrait** 🔒 | A portrait made of coloured characters that assembles itself, then breathes, blinks and follows your cursor | JavaScript |
+| <img src="./assets/logos/living-ascii-portrait.svg" width="44" height="44" alt=""><br>**Living ASCII Portrait** 🔒<br>[Live demo](https://living-ascii-portrait.vercel.app) | A portrait made of coloured characters that assembles itself, then breathes, blinks and follows your cursor | JavaScript |
 | <img src="./assets/logos/codesoft.svg" width="44" height="44" alt=""><br>[**codesoft**](https://github.com/Hamza-khan02/codesoft) | Console programs: number guessing game, calculator and tic-tac-toe | C++ |
 
 <sub>🔒 Private for now. The link shows up here automatically once the repo is public.</sub>

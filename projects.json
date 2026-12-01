@@ -55,7 +55,9 @@
     "repo": "living-ascii-portrait",
     "name": "Living ASCII Portrait",
     "description": "A portrait made of coloured characters that assembles itself, then breathes, blinks and follows your cursor",
-    "tech": "JavaScript"
+    "tech": "JavaScript",
+    "site": "https://living-ascii-portrait.vercel.app",
+    "siteLabel": "Live demo"
   },
   {
     "repo": "codesoft",
