@@ -45,7 +45,7 @@ const me = {
 |:---:|---|---|
 | <img src="./assets/logos/tripmate-ai.svg" width="44" height="44" alt=""><br>**TripMate AI** 🔒 | AI-powered travel planning: trips planned day by day with friends, shared expenses, bookings, a travel document wallet and an India-first destination catalogue | Next.js, Flutter, FastAPI, Supabase |
 | <img src="./assets/logos/indoor-academy.svg" width="44" height="44" alt=""><br>[**Indoor Academy**](https://github.com/Hamza-khan02/indoor-academy) | Management app for a cricket academy: students, coaches, batches, attendance, fees, tournaments and online booking of nets and turf | Next.js, Prisma, SQLite |
-| **MY JARVIS** 🔒 | Windows voice assistant that understands Hindi, Hinglish and English, acts on your PC and speaks its replies | Python |
+| <img src="./assets/logos/my_jarvis.svg" width="44" height="44" alt=""><br>**MY JARVIS** 🔒 | Windows voice assistant that understands Hindi, Hinglish and English, acts on your PC and speaks its replies | Python |
 | <img src="./assets/logos/mailpilot-app.svg" width="44" height="44" alt=""><br>**MailPilot** 🔒<br>[Website](https://hamza-khan02.github.io/mailpilot/) | Windows app that sends scheduled emails from your own Gmail and Outlook accounts through the official Gmail API and Microsoft Graph | Python |
 | <img src="./assets/logos/quirex.svg" width="44" height="44" alt=""><br>[**Quirex**](https://github.com/Hamza-khan02/quirex) | Real-estate web app where admins list properties and users browse and buy them | React, Express, MongoDB |
 | <img src="./assets/logos/codemotion.svg" width="44" height="44" alt=""><br>**CODEMOTION** 🔒<br>[Live demo](https://codemotion-six.vercel.app) | Image reconstruction studio: your photo rebuilt from thousands of true-colour squares | TypeScript |

@@ -69,7 +69,7 @@ const logos = {
 <circle cx="43.8" cy="44.3" r="2" fill="#fff" opacity=".45"/>`),
 
   // MY JARVIS: a listening ring with a voice wave inside
-  'my-jarvis': icon('#0b1120', '#1e3a8a', `
+  my_jarvis: icon('#0b1120', '#1e3a8a', `
 <circle cx="32" cy="32" r="21" fill="none" stroke="#22d3ee" stroke-width="2.5" opacity=".95"/>
 <circle cx="32" cy="32" r="15.5" fill="#22d3ee" fill-opacity=".08" stroke="#22d3ee" stroke-width="1.2" opacity=".55"/>
 <path d="M32 9.5v3M32 51.5v3M9.5 32h3M51.5 32h3" stroke="#67e8f9" stroke-width="2" stroke-linecap="round" opacity=".7"/>
